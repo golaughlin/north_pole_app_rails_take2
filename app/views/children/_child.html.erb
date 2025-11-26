@@ -1,0 +1,22 @@
+<div id="<%= dom_id child %>" class="w-full sm:w-auto my-5 space-y-5">
+  <div>
+    <strong class="block font-medium mb-1">First name:</strong>
+    <%= child.first_name %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Last name:</strong>
+    <%= child.last_name %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Date of birth:</strong>
+    <%= child.date_of_birth %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Hometown:</strong>
+    <%= child.hometown %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Is nice:</strong>
+    <%= child.is_nice? ? "Yes" : "No" %>
+  </div>
+</div>
